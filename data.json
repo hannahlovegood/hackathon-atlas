@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-31T02:12:30.336Z",
+ "updated": "2027-01-01T02:28:54.371Z",
  "stats": {
-  "total": 466,
-  "onsite": 378,
+  "total": 469,
+  "onsite": 381,
   "online": 88,
   "countries": 50
  },
@@ -31,7 +31,7 @@
    "prizeUSD": 0,
    "prizeText": "$0",
    "org": "nill",
-   "regs": 1417,
+   "regs": 1428,
    "rank": null
   },
   {
@@ -59,7 +59,7 @@
    "prizeUSD": 0,
    "prizeText": "$0",
    "org": "Student Organization",
-   "regs": 604,
+   "regs": 611,
    "rank": null
   },
   {
@@ -85,7 +85,7 @@
    "prizeUSD": 0,
    "prizeText": "$0",
    "org": "Binnovative",
-   "regs": 614,
+   "regs": 623,
    "rank": null
   },
   {
@@ -111,7 +111,7 @@
    "prizeUSD": 3000,
    "prizeText": "$3,000",
    "org": "BranchOut!",
-   "regs": 680,
+   "regs": 757,
    "rank": null
   },
   {
@@ -137,7 +137,7 @@
    "prizeUSD": 0,
    "prizeText": "$0",
    "org": "Binnovative",
-   "regs": 82,
+   "regs": 88,
    "rank": null
   },
   {
@@ -190,7 +190,7 @@
    "prizeUSD": 10000,
    "prizeText": "$10,000",
    "org": "Cognizant",
-   "regs": 10998,
+   "regs": 11304,
    "rank": null
   },
   {
@@ -217,7 +217,7 @@
    "prizeUSD": 0,
    "prizeText": "$0",
    "org": "Teens in AI",
-   "regs": 757,
+   "regs": 778,
    "rank": null
   },
   {
@@ -243,7 +243,7 @@
    "prizeUSD": 0,
    "prizeText": "$0",
    "org": "VidOpt LLC",
-   "regs": 139,
+   "regs": 147,
    "rank": null
   },
   {
@@ -271,7 +271,7 @@
    "prizeUSD": 25000,
    "prizeText": "$25,000",
    "org": "Cloud9",
-   "regs": 7157,
+   "regs": 7294,
    "rank": null
   },
   {
@@ -297,7 +297,7 @@
    "prizeUSD": 66000,
    "prizeText": "$66,000",
    "org": "XR Bootcamp",
-   "regs": 2415,
+   "regs": 2454,
    "rank": null
   },
   {
@@ -323,33 +323,7 @@
    "prizeUSD": 40000,
    "prizeText": "$40,000",
    "org": "Amazon",
-   "regs": 259,
-   "rank": null
-  },
-  {
-   "id": "dp-32267",
-   "name": "Global Open source competition (Elite Coders Winter of Code)",
-   "source": "devpost",
-   "url": "https://ecwoc.devpost.com/",
-   "type": "hackathon",
-   "online": true,
-   "city": null,
-   "country": null,
-   "countryCode": null,
-   "region": "线上",
-   "lat": null,
-   "lng": null,
-   "exact": false,
-   "start": "2026-11-29",
-   "end": "2026-12-31",
-   "days": 33,
-   "cats": [
-    "dev"
-   ],
-   "prizeUSD": 0,
-   "prizeText": "$0",
-   "org": "elite coders",
-   "regs": 221,
+   "regs": 260,
    "rank": null
   },
   {
@@ -376,7 +350,7 @@
    "prizeUSD": 1000,
    "prizeText": "₹ 1,000",
    "org": "Mulearn MBCCET ",
-   "regs": 199,
+   "regs": 207,
    "rank": null
   },
   {
@@ -402,33 +376,7 @@
    "prizeUSD": 30000,
    "prizeText": "$30,000",
    "org": "Twilio",
-   "regs": 9918,
-   "rank": null
-  },
-  {
-   "id": "dp-32231",
-   "name": "Zyrelyx Global AI Hackathon",
-   "source": "devpost",
-   "url": "https://zyrelyx-global-ai-hackathon.devpost.com/",
-   "type": "hackathon",
-   "online": true,
-   "city": null,
-   "country": null,
-   "countryCode": null,
-   "region": "线上",
-   "lat": null,
-   "lng": null,
-   "exact": false,
-   "start": "2026-12-01",
-   "end": "2026-12-31",
-   "days": 31,
-   "cats": [
-    "ai"
-   ],
-   "prizeUSD": 14375,
-   "prizeText": "$14,375",
-   "org": "Zyrelyx",
-   "regs": 1838,
+   "regs": 10151,
    "rank": null
   },
   {
@@ -455,7 +403,7 @@
    "prizeUSD": 0,
    "prizeText": "$0",
    "org": "COLORSTACKatFIU",
-   "regs": 149,
+   "regs": 153,
    "rank": null
   },
   {
@@ -473,15 +421,15 @@
    "lng": null,
    "exact": false,
    "start": "2026-12-02",
-   "end": "2026-12-31",
-   "days": 30,
+   "end": "2027-01-02",
+   "days": 32,
    "cats": [
     "general"
    ],
    "prizeUSD": 0,
    "prizeText": "$0",
    "org": "Hackspire AI",
-   "regs": 365,
+   "regs": 383,
    "rank": null
   },
   {
@@ -507,7 +455,7 @@
    "prizeUSD": 0,
    "prizeText": "$0",
    "org": "Innovation Hacks",
-   "regs": 143,
+   "regs": 149,
    "rank": null
   },
   {
@@ -533,33 +481,7 @@
    "prizeUSD": 5000,
    "prizeText": "$5,000",
    "org": "AI SKILLS LAB KIET",
-   "regs": 971,
-   "rank": null
-  },
-  {
-   "id": "dp-32350",
-   "name": "CSAI RESEARCH | WINTER 26",
-   "source": "devpost",
-   "url": "https://csai-research-winter-26.devpost.com/",
-   "type": "hackathon",
-   "online": true,
-   "city": null,
-   "country": null,
-   "countryCode": null,
-   "region": "线上",
-   "lat": null,
-   "lng": null,
-   "exact": false,
-   "start": "2026-12-08",
-   "end": "2026-12-31",
-   "days": 24,
-   "cats": [
-    "ai"
-   ],
-   "prizeUSD": 1000,
-   "prizeText": "$1,000",
-   "org": "Cal Poly San Luis Obispo",
-   "regs": 122,
+   "regs": 993,
    "rank": null
   },
   {
@@ -586,7 +508,7 @@
    "prizeUSD": 0,
    "prizeText": "$0",
    "org": "Open Health AI Collective",
-   "regs": 241,
+   "regs": 260,
    "rank": null
   },
   {
@@ -612,7 +534,7 @@
    "prizeUSD": 0,
    "prizeText": "$0",
    "org": "Syntax Hacks Team",
-   "regs": 1404,
+   "regs": 1441,
    "rank": null
   },
   {
@@ -665,7 +587,7 @@
    "prizeUSD": 50000,
    "prizeText": "$50,000",
    "org": "nebius",
-   "regs": 3353,
+   "regs": 3525,
    "rank": null
   },
   {
@@ -691,7 +613,7 @@
    "prizeUSD": 1700,
    "prizeText": "$1,700",
    "org": "Cosmo Hacks",
-   "regs": 5133,
+   "regs": 5222,
    "rank": null
   },
   {
@@ -717,7 +639,7 @@
    "prizeUSD": 0,
    "prizeText": "$0",
    "org": "CodeTheCure",
-   "regs": 254,
+   "regs": 270,
    "rank": null
   },
   {
@@ -744,7 +666,7 @@
    "prizeUSD": 335,
    "prizeText": "$335",
    "org": "Hyperlattice",
-   "regs": 247,
+   "regs": 259,
    "rank": null
   },
   {
@@ -771,7 +693,7 @@
    "prizeUSD": 0,
    "prizeText": "$0",
    "org": "Devpost",
-   "regs": 103,
+   "regs": 112,
    "rank": null
   },
   {
@@ -797,7 +719,7 @@
    "prizeUSD": 2500,
    "prizeText": "$2,500",
    "org": "Devpost",
-   "regs": 740,
+   "regs": 775,
    "rank": null
   },
   {
@@ -823,7 +745,7 @@
    "prizeUSD": 0,
    "prizeText": "$0",
    "org": "NUS Fintech Society",
-   "regs": 235,
+   "regs": 263,
    "rank": null
   },
   {
@@ -841,8 +763,8 @@
    "lng": null,
    "exact": false,
    "start": "2026-12-23",
-   "end": "2026-12-31",
-   "days": 9,
+   "end": "2027-01-24",
+   "days": 33,
    "cats": [
     "ai"
    ],
@@ -867,8 +789,8 @@
    "lng": null,
    "exact": false,
    "start": "2026-12-23",
-   "end": "2026-12-31",
-   "days": 9,
+   "end": "2027-01-24",
+   "days": 33,
    "cats": [
     "general"
    ],
@@ -901,7 +823,7 @@
    "prizeUSD": 0,
    "prizeText": "$0",
    "org": "Westwood AI Club",
-   "regs": 282,
+   "regs": 312,
    "rank": null
   },
   {
@@ -927,7 +849,7 @@
    "prizeUSD": 1900,
    "prizeText": "$CAD 1,900",
    "org": "HackTheCure",
-   "regs": 266,
+   "regs": 291,
    "rank": null
   },
   {
@@ -953,7 +875,7 @@
    "prizeUSD": 0,
    "prizeText": "$0",
    "org": "GlobalInnovationLeague",
-   "regs": 115,
+   "regs": 135,
    "rank": null
   },
   {
@@ -971,8 +893,8 @@
    "lng": null,
    "exact": false,
    "start": "2026-12-27",
-   "end": "2027-01-03",
-   "days": 8,
+   "end": "2027-01-20",
+   "days": 25,
    "cats": [
     "web3",
     "ai",
@@ -981,34 +903,8 @@
    "prizeUSD": 0,
    "prizeText": "₹ 0",
    "org": "not yet",
-   "regs": 20,
+   "regs": 26,
    "rank": null
-  },
-  {
-   "id": "ccf-ispa26",
-   "name": "ISPA 2026",
-   "source": "ccfddl",
-   "url": "https://ieee-ai-for-science.org/2026/ispa/",
-   "type": "academic",
-   "online": false,
-   "city": "Kuala Lumpur",
-   "country": "马来西亚",
-   "countryCode": "MY",
-   "region": "亚洲",
-   "lat": 3.139,
-   "lng": 101.6869,
-   "exact": true,
-   "start": "2026-12-27",
-   "end": "2026-12-31",
-   "days": 5,
-   "cats": [
-    "dev"
-   ],
-   "prizeUSD": 0,
-   "prizeText": "",
-   "org": "IEEE International Symposium on Parallel and Distributed Processing",
-   "regs": 0,
-   "rank": "CCF-C"
   },
   {
    "id": "dp-32495",
@@ -1034,7 +930,7 @@
    "prizeUSD": 1750,
    "prizeText": "$1,750",
    "org": "beyond Tomorrow Summit",
-   "regs": 101,
+   "regs": 168,
    "rank": null
   },
   {
@@ -1060,7 +956,7 @@
    "prizeUSD": 10000,
    "prizeText": "$10,000",
    "org": "Paramam",
-   "regs": 552,
+   "regs": 595,
    "rank": null
   },
   {
@@ -1087,7 +983,7 @@
    "prizeUSD": 65000,
    "prizeText": "₹ 65,000",
    "org": "Interloop Consulting",
-   "regs": 136,
+   "regs": 151,
    "rank": null
   },
   {
@@ -1113,7 +1009,7 @@
    "prizeUSD": 0,
    "prizeText": "$0",
    "org": "JanHacks",
-   "regs": 60,
+   "regs": 64,
    "rank": null
   },
   {
@@ -1140,7 +1036,7 @@
    "prizeUSD": 98382,
    "prizeText": "$98,382",
    "org": "FrostByte",
-   "regs": 289,
+   "regs": 322,
    "rank": null
   },
   {
@@ -1180,8 +1076,8 @@
    "country": "美国",
    "countryCode": "US",
    "region": "北美",
-   "lat": 39.8253,
-   "lng": -98.7412,
+   "lat": 39.4582,
+   "lng": -97.8818,
    "exact": false,
    "start": "2027-01-05",
    "end": "2027-01-08",
@@ -1350,7 +1246,7 @@
    "prizeUSD": 18221,
    "prizeText": "$18,221",
    "org": "Checkpoint",
-   "regs": 498,
+   "regs": 518,
    "rank": null
   },
   {
@@ -1456,7 +1352,7 @@
    "prizeUSD": 73026,
    "prizeText": "$73,026",
    "org": "Students in AI",
-   "regs": 108,
+   "regs": 117,
    "rank": null
   },
   {
@@ -1496,8 +1392,8 @@
    "country": "格鲁吉亚",
    "countryCode": "GE",
    "region": "亚洲",
-   "lat": 42.3359,
-   "lng": 44.1309,
+   "lat": 42.3253,
+   "lng": 43.2588,
    "exact": false,
    "start": "2027-01-10",
    "end": "2027-01-13",
@@ -1614,7 +1510,7 @@
    "prizeUSD": 50000,
    "prizeText": "₹ 50,000",
    "org": "Moss",
-   "regs": 139,
+   "regs": 148,
    "rank": null
   },
   {
@@ -1797,7 +1693,7 @@
    "prizeUSD": 68651,
    "prizeText": "$68,651",
    "org": "Neighborhood Hacks",
-   "regs": 142,
+   "regs": 165,
    "rank": null
   },
   {
@@ -1823,7 +1719,7 @@
    "prizeUSD": 0,
    "prizeText": "$0",
    "org": "Butt Networks",
-   "regs": 104,
+   "regs": 111,
    "rank": null
   },
   {
@@ -2033,7 +1929,7 @@
    "prizeUSD": 0,
    "prizeText": "$0",
    "org": "Drexel IEEE",
-   "regs": 60,
+   "regs": 63,
    "rank": null
   },
   {
@@ -2087,7 +1983,7 @@
    "prizeUSD": 500,
    "prizeText": "€500",
    "org": "women in data",
-   "regs": 224,
+   "regs": 228,
    "rank": null
   },
   {
@@ -2114,7 +2010,7 @@
    "prizeUSD": 0,
    "prizeText": "₹ 0",
    "org": "Computer Science and AI Circle @ IISH",
-   "regs": 134,
+   "regs": 144,
    "rank": null
   },
   {
@@ -2270,7 +2166,7 @@
    "prizeUSD": 0,
    "prizeText": "$0",
    "org": "Hoya Hacks",
-   "regs": 61,
+   "regs": 64,
    "rank": null
   },
   {
@@ -2296,7 +2192,7 @@
    "prizeUSD": 300,
    "prizeText": "$300",
    "org": "HKN (Eta Kappa Nu)",
-   "regs": 55,
+   "regs": 56,
    "rank": null
   },
   {
@@ -2322,7 +2218,7 @@
    "prizeUSD": 1000,
    "prizeText": "$1,000",
    "org": "NJhackers",
-   "regs": 38,
+   "regs": 44,
    "rank": null
   },
   {
@@ -2348,7 +2244,7 @@
    "prizeUSD": 0,
    "prizeText": "$0",
    "org": "Independent Student Organizer",
-   "regs": 43,
+   "regs": 48,
    "rank": null
   },
   {
@@ -2427,7 +2323,7 @@
    "prizeUSD": 15000,
    "prizeText": "$15,000",
    "org": "DevNetwork",
-   "regs": 1325,
+   "regs": 1389,
    "rank": null
   },
   {
@@ -2453,7 +2349,7 @@
    "prizeUSD": 0,
    "prizeText": "$0",
    "org": "SunnyHacks",
-   "regs": 473,
+   "regs": 478,
    "rank": null
   },
   {
@@ -2531,7 +2427,7 @@
    "prizeUSD": 700,
    "prizeText": "$700",
    "org": "Global NGO Executive Committee",
-   "regs": 253,
+   "regs": 260,
    "rank": null
   },
   {
@@ -2557,7 +2453,7 @@
    "prizeUSD": 1500,
    "prizeText": "$1,500",
    "org": "Launchly",
-   "regs": 94,
+   "regs": 100,
    "rank": null
   },
   {
@@ -2665,6 +2561,33 @@
    "rank": null
   },
   {
+   "id": "dp-32414",
+   "name": "Africa Digital ID Hackathon 2027",
+   "source": "devpost",
+   "url": "https://africadigitalidhackathon2027.devpost.com/",
+   "type": "hackathon",
+   "online": true,
+   "city": "Kigali Rwanda",
+   "country": null,
+   "countryCode": null,
+   "region": "线上",
+   "lat": null,
+   "lng": null,
+   "exact": false,
+   "start": "2027-01-31",
+   "end": "2027-02-01",
+   "days": 2,
+   "cats": [
+    "social",
+    "dev"
+   ],
+   "prizeUSD": 0,
+   "prizeText": "$0",
+   "org": "Carnegie Mellon University Africa",
+   "regs": 37,
+   "rank": null
+  },
+  {
    "id": "ct-3rdinternationalconferenceonartificialin",
    "name": "3rd International Conference on Artificial Intelligence and Data Science",
    "source": "confstech",
@@ -2713,7 +2636,7 @@
    "prizeUSD": 10000,
    "prizeText": "$10,000",
    "org": "IWU",
-   "regs": 382,
+   "regs": 383,
    "rank": null
   },
   {
@@ -2821,7 +2744,7 @@
    "prizeUSD": 0,
    "prizeText": "$0",
    "org": "BurHacks",
-   "regs": 176,
+   "regs": 181,
    "rank": null
   },
   {
@@ -2874,7 +2797,7 @@
    "prizeUSD": 10200,
    "prizeText": "$10,200",
    "org": "AI for Human Impact",
-   "regs": 239,
+   "regs": 244,
    "rank": null
   },
   {
@@ -2952,7 +2875,7 @@
    "prizeUSD": 10000,
    "prizeText": "$10,000",
    "org": "NTU Women In Tech",
-   "regs": 37,
+   "regs": 38,
    "rank": null
   },
   {
@@ -3030,7 +2953,7 @@
    "prizeUSD": 0,
    "prizeText": "$0",
    "org": "MegaHackathonLeague",
-   "regs": 65,
+   "regs": 67,
    "rank": null
   },
   {
@@ -3096,8 +3019,8 @@
    "country": "美国",
    "countryCode": "US",
    "region": "北美",
-   "lat": 40.0586,
-   "lng": -97.8534,
+   "lat": 39.8406,
+   "lng": -97.7181,
    "exact": false,
    "start": "2027-02-17",
    "end": "2027-02-20",
@@ -3212,7 +3135,7 @@
    "prizeUSD": 0,
    "prizeText": "$0",
    "org": "HackTCNJ",
-   "regs": 116,
+   "regs": 117,
    "rank": null
   },
   {
@@ -3242,6 +3165,32 @@
    "rank": "CCF-A"
   },
   {
+   "id": "dp-31522",
+   "name": "WiCS Hackathon",
+   "source": "devpost",
+   "url": "https://wics-hackathon.devpost.com/",
+   "type": "hackathon",
+   "online": true,
+   "city": null,
+   "country": null,
+   "countryCode": null,
+   "region": "线上",
+   "lat": null,
+   "lng": null,
+   "exact": false,
+   "start": "2027-02-28",
+   "end": "2027-03-02",
+   "days": 3,
+   "cats": [
+    "social"
+   ],
+   "prizeUSD": 0,
+   "prizeText": "$0",
+   "org": "MLH",
+   "regs": 37,
+   "rank": null
+  },
+  {
    "id": "dp-31535",
    "name": "Build Beyond Hackathon",
    "source": "devpost",
@@ -3264,7 +3213,7 @@
    "prizeUSD": 5000,
    "prizeText": "$5,000",
    "org": "OSC",
-   "regs": 261,
+   "regs": 270,
    "rank": null
   },
   {
@@ -3488,8 +3437,8 @@
    "country": "印度",
    "countryCode": "IN",
    "region": "亚洲",
-   "lat": 20.7458,
-   "lng": 78.9979,
+   "lat": 20.9658,
+   "lng": 79.3202,
    "exact": false,
    "start": "2027-03-08",
    "end": "2027-03-12",
@@ -3644,8 +3593,8 @@
    "country": "美国",
    "countryCode": "US",
    "region": "北美",
-   "lat": 39.6249,
-   "lng": -97.8662,
+   "lat": 39.8893,
+   "lng": -98.7883,
    "exact": false,
    "start": "2027-03-10",
    "end": "2027-03-12",
@@ -4803,7 +4752,7 @@
    "prizeUSD": 100,
    "prizeText": "$100",
    "org": "UCF",
-   "regs": 48,
+   "regs": 51,
    "rank": null
   },
   {
@@ -4843,8 +4792,8 @@
    "country": "中国",
    "countryCode": "CN",
    "region": "亚洲",
-   "lat": 36.0371,
-   "lng": 104.0045,
+   "lat": 36.1256,
+   "lng": 104.7084,
    "exact": false,
    "start": "2027-04-09",
    "end": "2027-04-11",
@@ -4947,8 +4896,8 @@
    "country": "瑞士",
    "countryCode": "CH",
    "region": "欧洲",
-   "lat": 46.5595,
-   "lng": 8.6319,
+   "lat": 46.6249,
+   "lng": 8.9338,
    "exact": false,
    "start": "2027-04-12",
    "end": "2027-04-15",
@@ -5456,7 +5405,7 @@
    "prizeUSD": 10000,
    "prizeText": "$CAD 10,000",
    "org": "BearHacks",
-   "regs": 57,
+   "regs": 58,
    "rank": null
   },
   {
@@ -5782,8 +5731,8 @@
    "country": "冰岛",
    "countryCode": "IS",
    "region": "欧洲",
-   "lat": 64.8702,
-   "lng": -18.1171,
+   "lat": 65.043,
+   "lng": -19.6226,
    "exact": false,
    "start": "2027-05-04",
    "end": "2027-05-06",
@@ -6406,8 +6355,8 @@
    "country": "西班牙",
    "countryCode": "ES",
    "region": "欧洲",
-   "lat": 40.0817,
-   "lng": -3.8998,
+   "lat": 40.2155,
+   "lng": -3.4164,
    "exact": false,
    "start": "2027-05-17",
    "end": "2027-05-21",
@@ -6666,8 +6615,8 @@
    "country": "美国",
    "countryCode": "US",
    "region": "北美",
-   "lat": 39.8406,
-   "lng": -97.7181,
+   "lat": 39.9216,
+   "lng": -98.0069,
    "exact": false,
    "start": "2027-05-24",
    "end": "2027-05-27",
@@ -6692,8 +6641,8 @@
    "country": "荷兰",
    "countryCode": "NL",
    "region": "欧洲",
-   "lat": 52.4442,
-   "lng": 5.6993,
+   "lat": 51.6966,
+   "lng": 5.0642,
    "exact": false,
    "start": "2027-05-24",
    "end": "2027-05-28",
@@ -6718,8 +6667,8 @@
    "country": "德国",
    "countryCode": "DE",
    "region": "欧洲",
-   "lat": 51.0334,
-   "lng": 9.5389,
+   "lat": 51.6135,
+   "lng": 10.426,
    "exact": false,
    "start": "2027-05-24",
    "end": "2027-05-26",
@@ -6887,7 +6836,7 @@
    "prizeUSD": 12500,
    "prizeText": "$12,500",
    "org": "DevNetwork",
-   "regs": 118,
+   "regs": 124,
    "rank": null
   },
   {
@@ -7424,8 +7373,8 @@
    "country": "美国",
    "countryCode": "US",
    "region": "北美",
-   "lat": 39.3966,
-   "lng": -98.8358,
+   "lat": 39.7702,
+   "lng": -97.7171,
    "exact": false,
    "start": "2027-06-07",
    "end": "2027-06-08",
@@ -7923,8 +7872,8 @@
    "country": "美国",
    "countryCode": "US",
    "region": "北美",
-   "lat": 39.802,
-   "lng": -98.7008,
+   "lat": 40.1442,
+   "lng": -98.2007,
    "exact": false,
    "start": "2027-06-14",
    "end": "2027-06-17",
@@ -7949,8 +7898,8 @@
    "country": "瑞典",
    "countryCode": "SE",
    "region": "欧洲",
-   "lat": 60.243,
-   "lng": 17.9774,
+   "lat": 60.2592,
+   "lng": 18.0034,
    "exact": false,
    "start": "2027-06-14",
    "end": "2027-06-16",
@@ -8002,8 +7951,8 @@
    "country": "加拿大",
    "countryCode": "CA",
    "region": "北美",
-   "lat": 56.0456,
-   "lng": -106.521,
+   "lat": 56.1359,
+   "lng": -105.5691,
    "exact": false,
    "start": "2027-06-15",
    "end": "2027-06-18",
@@ -8278,6 +8227,32 @@
    "rank": "CCF-B"
   },
   {
+   "id": "ccf-podc27",
+   "name": "PODC 2027",
+   "source": "ccfddl",
+   "url": "https://www.podc.org/podc2027/",
+   "type": "academic",
+   "online": false,
+   "city": "Reykjavik University",
+   "country": "冰岛",
+   "countryCode": "IS",
+   "region": "欧洲",
+   "lat": 64.4766,
+   "lng": -18.8193,
+   "exact": false,
+   "start": "2027-06-21",
+   "end": "2027-06-25",
+   "days": 5,
+   "cats": [
+    "dev"
+   ],
+   "prizeUSD": 0,
+   "prizeText": "",
+   "org": "ACM Symposium on Principles of Distributed Computing",
+   "regs": 0,
+   "rank": "CCF-B"
+  },
+  {
    "id": "ccf-idc27",
    "name": "IDC 2027",
    "source": "ccfddl",
@@ -8340,8 +8315,8 @@
    "country": "美国",
    "countryCode": "US",
    "region": "北美",
-   "lat": 39.7462,
-   "lng": -99.3642,
+   "lat": 40.2255,
+   "lng": -98.5011,
    "exact": false,
    "start": "2027-06-21",
    "end": "2027-06-24",
@@ -8392,8 +8367,8 @@
    "country": "美国",
    "countryCode": "US",
    "region": "北美",
-   "lat": 39.7979,
-   "lng": -98.235,
+   "lat": 40.0586,
+   "lng": -97.8534,
    "exact": false,
    "start": "2027-06-22",
    "end": "2027-06-24",
@@ -8444,8 +8419,8 @@
    "country": "波兰",
    "countryCode": "PL",
    "region": "欧洲",
-   "lat": 52.2658,
-   "lng": 19.4202,
+   "lat": 51.8626,
+   "lng": 19.9407,
    "exact": false,
    "start": "2027-06-23",
    "end": "2027-06-25",
@@ -8626,8 +8601,8 @@
    "country": "英国",
    "countryCode": "GB",
    "region": "欧洲",
-   "lat": 54.4255,
-   "lng": -1.9011,
+   "lat": 54.1371,
+   "lng": -2.1955,
    "exact": false,
    "start": "2027-06-28",
    "end": "2027-07-01",
@@ -8860,8 +8835,8 @@
    "country": "塞浦路斯",
    "countryCode": "CY",
    "region": "欧洲",
-   "lat": 34.6766,
-   "lng": 33.5807,
+   "lat": 35.0456,
+   "lng": 33.179,
    "exact": false,
    "start": "2027-07-05",
    "end": "2027-07-09",
@@ -8874,6 +8849,32 @@
    "org": "European Conference on Computer Supported Cooperative Work",
    "regs": 0,
    "rank": "CCF-B"
+  },
+  {
+   "id": "ccf-cloud27",
+   "name": "Cloud 2027",
+   "source": "ccfddl",
+   "url": "https://services.conferences.computer.org/2027/cloud-2027/",
+   "type": "academic",
+   "online": false,
+   "city": "Abu Dhabi",
+   "country": "阿联酋",
+   "countryCode": "AE",
+   "region": "亚洲",
+   "lat": 24.4539,
+   "lng": 54.3773,
+   "exact": true,
+   "start": "2027-07-05",
+   "end": "2027-07-09",
+   "days": 5,
+   "cats": [
+    "general"
+   ],
+   "prizeUSD": 0,
+   "prizeText": "",
+   "org": "IEEE International Conference on Cloud Computing",
+   "regs": 0,
+   "rank": "CCF-C"
   },
   {
    "id": "ccf-eurosp27",
@@ -8900,6 +8901,32 @@
    "org": "IEEE European Symposium on Security and Privacy",
    "regs": 0,
    "rank": "CCF-C"
+  },
+  {
+   "id": "ccf-icws27",
+   "name": "ICWS 2027",
+   "source": "ccfddl",
+   "url": "https://services.conferences.computer.org/2027/icws-2027/",
+   "type": "academic",
+   "online": false,
+   "city": "Abu Dhabi",
+   "country": "阿联酋",
+   "countryCode": "AE",
+   "region": "亚洲",
+   "lat": 24.4539,
+   "lng": 54.3773,
+   "exact": true,
+   "start": "2027-07-05",
+   "end": "2027-07-09",
+   "days": 5,
+   "cats": [
+    "dev"
+   ],
+   "prizeUSD": 0,
+   "prizeText": "",
+   "org": "IEEE International Conference on Web Services (Research Track)",
+   "regs": 0,
+   "rank": "CCF-B"
   },
   {
    "id": "ccf-rss27",
@@ -9318,6 +9345,32 @@
    "rank": "CCF-A"
   },
   {
+   "id": "ccf-qrs27",
+   "name": "QRS 2027",
+   "source": "ccfddl",
+   "url": "https://qrs27.techconf.org/",
+   "type": "academic",
+   "online": false,
+   "city": "Paris",
+   "country": "法国",
+   "countryCode": "FR",
+   "region": "欧洲",
+   "lat": 48.8566,
+   "lng": 2.3522,
+   "exact": true,
+   "start": "2027-07-20",
+   "end": "2027-07-22",
+   "days": 3,
+   "cats": [
+    "dev"
+   ],
+   "prizeUSD": 0,
+   "prizeText": "",
+   "org": "IEEE International Conference on Software Quality, Reliability and",
+   "regs": 0,
+   "rank": "CCF-C"
+  },
+  {
    "id": "ccf-cav27",
    "name": "CAV 2027",
    "source": "ccfddl",
@@ -9354,8 +9407,8 @@
    "country": "中国",
    "countryCode": "CN",
    "region": "亚洲",
-   "lat": 36.2474,
-   "lng": 104.0482,
+   "lat": 35.8979,
+   "lng": 104.565,
    "exact": false,
    "start": "2027-07-22",
    "end": "2027-07-26",
@@ -10252,7 +10305,7 @@
    "prizeUSD": 12500,
    "prizeText": "$12,500",
    "org": "DevNetwork",
-   "regs": 61,
+   "regs": 63,
    "rank": null
   },
   {
@@ -10266,8 +10319,8 @@
    "country": "墨西哥",
    "countryCode": "MX",
    "region": "北美",
-   "lat": 23.8256,
-   "lng": -101.9916,
+   "lat": 23.602,
+   "lng": -102.6008,
    "exact": false,
    "start": "2027-09-06",
    "end": "2027-09-09",
@@ -10553,8 +10606,8 @@
    "country": "塞浦路斯",
    "countryCode": "CY",
    "region": "欧洲",
-   "lat": 34.7582,
-   "lng": 34.1182,
+   "lat": 35.2458,
+   "lng": 33.3979,
    "exact": false,
    "start": "2027-09-20",
    "end": "2027-09-23",
@@ -10631,8 +10684,8 @@
    "country": "荷兰",
    "countryCode": "NL",
    "region": "欧洲",
-   "lat": 52.5135,
-   "lng": 5.326,
+   "lat": 51.6817,
+   "lng": 5.1002,
    "exact": false,
    "start": "2027-09-26",
    "end": "2027-10-01",
@@ -10944,8 +10997,8 @@
    "country": "美国",
    "countryCode": "US",
    "region": "北美",
-   "lat": 39.7626,
-   "lng": -97.7593,
+   "lat": 40.1474,
+   "lng": -98.7518,
    "exact": false,
    "start": "2027-10-10",
    "end": "2027-10-15",
@@ -11152,8 +11205,8 @@
    "country": "中国",
    "countryCode": "CN",
    "region": "亚洲",
-   "lat": 36.0592,
-   "lng": 103.6034,
+   "lat": 35.6301,
+   "lng": 104.2499,
    "exact": false,
    "start": "2027-10-15",
    "end": "2027-10-18",
@@ -11308,8 +11361,8 @@
    "country": "中国",
    "countryCode": "CN",
    "region": "亚洲",
-   "lat": 35.6155,
-   "lng": 104.4836,
+   "lat": 35.6595,
+   "lng": 104.6319,
    "exact": false,
    "start": "2027-10-19",
    "end": "2027-10-22",
@@ -11360,8 +11413,8 @@
    "country": "美国",
    "countryCode": "US",
    "region": "北美",
-   "lat": 39.5301,
-   "lng": -98.5501,
+   "lat": 39.6334,
+   "lng": -99.4611,
    "exact": false,
    "start": "2027-10-24",
    "end": "2027-10-28",
@@ -11870,6 +11923,32 @@
    "rank": "CCF-N"
   },
   {
+   "id": "dp-32438",
+   "name": "United Hacks V10",
+   "source": "devpost",
+   "url": "https://unitedhacksv10.devpost.com/",
+   "type": "hackathon",
+   "online": true,
+   "city": null,
+   "country": null,
+   "countryCode": null,
+   "region": "线上",
+   "lat": null,
+   "lng": null,
+   "exact": false,
+   "start": "2028-01-07",
+   "end": "2028-01-09",
+   "days": 3,
+   "cats": [
+    "social"
+   ],
+   "prizeUSD": 18950,
+   "prizeText": "$18,950",
+   "org": "Hack United",
+   "regs": 55,
+   "rank": null
+  },
+  {
    "id": "ccf-fast28",
    "name": "FAST 2028",
    "source": "ccfddl",
@@ -11932,8 +12011,8 @@
    "country": "美国",
    "countryCode": "US",
    "region": "北美",
-   "lat": 39.9216,
-   "lng": -98.0069,
+   "lat": 39.7462,
+   "lng": -99.3642,
    "exact": false,
    "start": "2028-05-09",
    "end": "2028-05-11",
@@ -12126,7 +12205,7 @@
    "prizeUSD": 150,
    "prizeText": "$150",
    "org": "HoustonHacks2026",
-   "regs": 217,
+   "regs": 239,
    "rank": null
   },
   {
@@ -12152,7 +12231,7 @@
    "prizeUSD": 2500,
    "prizeText": "$2,500",
    "org": "Pennovation Works",
-   "regs": 55,
+   "regs": 56,
    "rank": null
   },
   {
