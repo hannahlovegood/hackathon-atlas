@@ -1,9 +1,9 @@
 {
- "updated": "2027-01-01T02:28:54.371Z",
+ "updated": "2027-01-02T02:26:33.379Z",
  "stats": {
-  "total": 469,
-  "onsite": 381,
-  "online": 88,
+  "total": 472,
+  "onsite": 382,
+  "online": 90,
   "countries": 50
  },
  "events": [
@@ -31,7 +31,7 @@
    "prizeUSD": 0,
    "prizeText": "$0",
    "org": "nill",
-   "regs": 1428,
+   "regs": 1447,
    "rank": null
   },
   {
@@ -59,7 +59,7 @@
    "prizeUSD": 0,
    "prizeText": "$0",
    "org": "Student Organization",
-   "regs": 611,
+   "regs": 617,
    "rank": null
   },
   {
@@ -85,7 +85,7 @@
    "prizeUSD": 0,
    "prizeText": "$0",
    "org": "Binnovative",
-   "regs": 623,
+   "regs": 646,
    "rank": null
   },
   {
@@ -111,7 +111,7 @@
    "prizeUSD": 3000,
    "prizeText": "$3,000",
    "org": "BranchOut!",
-   "regs": 757,
+   "regs": 806,
    "rank": null
   },
   {
@@ -137,7 +137,7 @@
    "prizeUSD": 0,
    "prizeText": "$0",
    "org": "Binnovative",
-   "regs": 88,
+   "regs": 95,
    "rank": null
   },
   {
@@ -190,7 +190,7 @@
    "prizeUSD": 10000,
    "prizeText": "$10,000",
    "org": "Cognizant",
-   "regs": 11304,
+   "regs": 11540,
    "rank": null
   },
   {
@@ -217,7 +217,7 @@
    "prizeUSD": 0,
    "prizeText": "$0",
    "org": "Teens in AI",
-   "regs": 778,
+   "regs": 790,
    "rank": null
   },
   {
@@ -243,7 +243,7 @@
    "prizeUSD": 0,
    "prizeText": "$0",
    "org": "VidOpt LLC",
-   "regs": 147,
+   "regs": 152,
    "rank": null
   },
   {
@@ -271,7 +271,7 @@
    "prizeUSD": 25000,
    "prizeText": "$25,000",
    "org": "Cloud9",
-   "regs": 7294,
+   "regs": 7420,
    "rank": null
   },
   {
@@ -297,7 +297,7 @@
    "prizeUSD": 66000,
    "prizeText": "$66,000",
    "org": "XR Bootcamp",
-   "regs": 2454,
+   "regs": 2507,
    "rank": null
   },
   {
@@ -323,7 +323,7 @@
    "prizeUSD": 40000,
    "prizeText": "$40,000",
    "org": "Amazon",
-   "regs": 260,
+   "regs": 261,
    "rank": null
   },
   {
@@ -350,7 +350,7 @@
    "prizeUSD": 1000,
    "prizeText": "₹ 1,000",
    "org": "Mulearn MBCCET ",
-   "regs": 207,
+   "regs": 217,
    "rank": null
   },
   {
@@ -376,34 +376,7 @@
    "prizeUSD": 30000,
    "prizeText": "$30,000",
    "org": "Twilio",
-   "regs": 10151,
-   "rank": null
-  },
-  {
-   "id": "dp-31734",
-   "name": "305 CodeFest Edition December 2026 — 305Hackathons.vercel.app",
-   "source": "devpost",
-   "url": "https://305codefestdec2026.devpost.com/",
-   "type": "hackathon",
-   "online": true,
-   "city": null,
-   "country": null,
-   "countryCode": null,
-   "region": "线上",
-   "lat": null,
-   "lng": null,
-   "exact": false,
-   "start": "2026-12-01",
-   "end": "2026-12-31",
-   "days": 31,
-   "cats": [
-    "social",
-    "security"
-   ],
-   "prizeUSD": 0,
-   "prizeText": "$0",
-   "org": "COLORSTACKatFIU",
-   "regs": 153,
+   "regs": 10394,
    "rank": null
   },
   {
@@ -429,7 +402,7 @@
    "prizeUSD": 0,
    "prizeText": "$0",
    "org": "Hackspire AI",
-   "regs": 383,
+   "regs": 391,
    "rank": null
   },
   {
@@ -455,7 +428,7 @@
    "prizeUSD": 0,
    "prizeText": "$0",
    "org": "Innovation Hacks",
-   "regs": 149,
+   "regs": 151,
    "rank": null
   },
   {
@@ -481,7 +454,7 @@
    "prizeUSD": 5000,
    "prizeText": "$5,000",
    "org": "AI SKILLS LAB KIET",
-   "regs": 993,
+   "regs": 1029,
    "rank": null
   },
   {
@@ -508,7 +481,7 @@
    "prizeUSD": 0,
    "prizeText": "$0",
    "org": "Open Health AI Collective",
-   "regs": 260,
+   "regs": 275,
    "rank": null
   },
   {
@@ -534,7 +507,7 @@
    "prizeUSD": 0,
    "prizeText": "$0",
    "org": "Syntax Hacks Team",
-   "regs": 1441,
+   "regs": 1477,
    "rank": null
   },
   {
@@ -587,7 +560,7 @@
    "prizeUSD": 50000,
    "prizeText": "$50,000",
    "org": "nebius",
-   "regs": 3525,
+   "regs": 3729,
    "rank": null
   },
   {
@@ -613,7 +586,7 @@
    "prizeUSD": 1700,
    "prizeText": "$1,700",
    "org": "Cosmo Hacks",
-   "regs": 5222,
+   "regs": 5314,
    "rank": null
   },
   {
@@ -639,7 +612,7 @@
    "prizeUSD": 0,
    "prizeText": "$0",
    "org": "CodeTheCure",
-   "regs": 270,
+   "regs": 282,
    "rank": null
   },
   {
@@ -666,7 +639,7 @@
    "prizeUSD": 335,
    "prizeText": "$335",
    "org": "Hyperlattice",
-   "regs": 259,
+   "regs": 274,
    "rank": null
   },
   {
@@ -693,7 +666,7 @@
    "prizeUSD": 0,
    "prizeText": "$0",
    "org": "Devpost",
-   "regs": 112,
+   "regs": 123,
    "rank": null
   },
   {
@@ -719,7 +692,7 @@
    "prizeUSD": 2500,
    "prizeText": "$2,500",
    "org": "Devpost",
-   "regs": 775,
+   "regs": 814,
    "rank": null
   },
   {
@@ -745,7 +718,7 @@
    "prizeUSD": 0,
    "prizeText": "$0",
    "org": "NUS Fintech Society",
-   "regs": 263,
+   "regs": 297,
    "rank": null
   },
   {
@@ -823,7 +796,7 @@
    "prizeUSD": 0,
    "prizeText": "$0",
    "org": "Westwood AI Club",
-   "regs": 312,
+   "regs": 376,
    "rank": null
   },
   {
@@ -849,7 +822,7 @@
    "prizeUSD": 1900,
    "prizeText": "$CAD 1,900",
    "org": "HackTheCure",
-   "regs": 291,
+   "regs": 312,
    "rank": null
   },
   {
@@ -875,7 +848,7 @@
    "prizeUSD": 0,
    "prizeText": "$0",
    "org": "GlobalInnovationLeague",
-   "regs": 135,
+   "regs": 150,
    "rank": null
   },
   {
@@ -903,7 +876,7 @@
    "prizeUSD": 0,
    "prizeText": "₹ 0",
    "org": "not yet",
-   "regs": 26,
+   "regs": 30,
    "rank": null
   },
   {
@@ -930,7 +903,7 @@
    "prizeUSD": 1750,
    "prizeText": "$1,750",
    "org": "beyond Tomorrow Summit",
-   "regs": 168,
+   "regs": 237,
    "rank": null
   },
   {
@@ -956,7 +929,112 @@
    "prizeUSD": 10000,
    "prizeText": "$10,000",
    "org": "Paramam",
-   "regs": 595,
+   "regs": 663,
+   "rank": null
+  },
+  {
+   "id": "dp-32209",
+   "name": "JanHacks™ 2027",
+   "source": "devpost",
+   "url": "https://janhacks-2027.devpost.com/",
+   "type": "hackathon",
+   "online": true,
+   "city": null,
+   "country": null,
+   "countryCode": null,
+   "region": "线上",
+   "lat": null,
+   "lng": null,
+   "exact": false,
+   "start": "2027-01-01",
+   "end": "2027-03-01",
+   "days": 60,
+   "cats": [
+    "general"
+   ],
+   "prizeUSD": 0,
+   "prizeText": "$0",
+   "org": "JanHacks",
+   "regs": 72,
+   "rank": null
+  },
+  {
+   "id": "dp-32031",
+   "name": "Steel City Codes Healthcare Hackathon",
+   "source": "devpost",
+   "url": "https://scc-healthcare-hackathon.devpost.com/",
+   "type": "hackathon",
+   "online": true,
+   "city": null,
+   "country": null,
+   "countryCode": null,
+   "region": "线上",
+   "lat": null,
+   "lng": null,
+   "exact": false,
+   "start": "2027-01-01",
+   "end": "2027-01-15",
+   "days": 15,
+   "cats": [
+    "ai",
+    "social"
+   ],
+   "prizeUSD": 680,
+   "prizeText": "$680",
+   "org": "Steel City Codes",
+   "regs": 43,
+   "rank": null
+  },
+  {
+   "id": "dp-32506",
+   "name": "Marina Winter STEM Challenge 2027",
+   "source": "devpost",
+   "url": "https://marina-stem-winter-2027.devpost.com/",
+   "type": "hackathon",
+   "online": true,
+   "city": null,
+   "country": null,
+   "countryCode": null,
+   "region": "线上",
+   "lat": null,
+   "lng": null,
+   "exact": false,
+   "start": "2027-01-01",
+   "end": "2027-03-20",
+   "days": 79,
+   "cats": [
+    "general"
+   ],
+   "prizeUSD": 25,
+   "prizeText": "$25",
+   "org": "Hack Club Marina Chapter",
+   "regs": 13,
+   "rank": null
+  },
+  {
+   "id": "dp-32237",
+   "name": "New years goal hackothon",
+   "source": "devpost",
+   "url": "https://thanksgiving-code.devpost.com/",
+   "type": "hackathon",
+   "online": true,
+   "city": null,
+   "country": null,
+   "countryCode": null,
+   "region": "线上",
+   "lat": null,
+   "lng": null,
+   "exact": false,
+   "start": "2027-01-01",
+   "end": "2027-01-07",
+   "days": 7,
+   "cats": [
+    "social"
+   ],
+   "prizeUSD": 0,
+   "prizeText": "$0",
+   "org": "shrimat koti",
+   "regs": 12,
    "rank": null
   },
   {
@@ -983,33 +1061,7 @@
    "prizeUSD": 65000,
    "prizeText": "₹ 65,000",
    "org": "Interloop Consulting",
-   "regs": 151,
-   "rank": null
-  },
-  {
-   "id": "dp-32209",
-   "name": "JanHacks™ 2027",
-   "source": "devpost",
-   "url": "https://janhacks-2027.devpost.com/",
-   "type": "hackathon",
-   "online": true,
-   "city": null,
-   "country": null,
-   "countryCode": null,
-   "region": "线上",
-   "lat": null,
-   "lng": null,
-   "exact": false,
-   "start": "2027-01-01",
-   "end": "2027-03-01",
-   "days": 60,
-   "cats": [
-    "general"
-   ],
-   "prizeUSD": 0,
-   "prizeText": "$0",
-   "org": "JanHacks",
-   "regs": 64,
+   "regs": 160,
    "rank": null
   },
   {
@@ -1036,7 +1088,33 @@
    "prizeUSD": 98382,
    "prizeText": "$98,382",
    "org": "FrostByte",
-   "regs": 322,
+   "regs": 366,
+   "rank": null
+  },
+  {
+   "id": "he-4-tata-innfuze-2027",
+   "name": "Tata InnFuze 2027",
+   "source": "hackerearth",
+   "url": "https://www.hackerearth.com/challenges/hackathon/tata-innfuze-2027/",
+   "type": "hackathon",
+   "online": true,
+   "city": null,
+   "country": null,
+   "countryCode": null,
+   "region": "线上",
+   "lat": null,
+   "lng": null,
+   "exact": false,
+   "start": "2027-01-04",
+   "end": "2027-01-31",
+   "days": 28,
+   "cats": [
+    "general"
+   ],
+   "prizeUSD": 0,
+   "prizeText": "",
+   "org": "HackerEarth",
+   "regs": 0,
    "rank": null
   },
   {
@@ -1246,7 +1324,7 @@
    "prizeUSD": 18221,
    "prizeText": "$18,221",
    "org": "Checkpoint",
-   "regs": 518,
+   "regs": 545,
    "rank": null
   },
   {
@@ -1352,7 +1430,7 @@
    "prizeUSD": 73026,
    "prizeText": "$73,026",
    "org": "Students in AI",
-   "regs": 117,
+   "regs": 131,
    "rank": null
   },
   {
@@ -1379,6 +1457,33 @@
    "prizeText": "",
    "org": "Confs.tech",
    "regs": 0,
+   "rank": null
+  },
+  {
+   "id": "dp-32499",
+   "name": "QuantHacks",
+   "source": "devpost",
+   "url": "https://quanthacks.devpost.com/",
+   "type": "hackathon",
+   "online": true,
+   "city": null,
+   "country": null,
+   "countryCode": null,
+   "region": "线上",
+   "lat": null,
+   "lng": null,
+   "exact": false,
+   "start": "2027-01-10",
+   "end": "2027-02-10",
+   "days": 32,
+   "cats": [
+    "ai",
+    "fintech"
+   ],
+   "prizeUSD": 23000,
+   "prizeText": "$23,000",
+   "org": "QuantHacks",
+   "regs": 49,
    "rank": null
   },
   {
@@ -1510,7 +1615,7 @@
    "prizeUSD": 50000,
    "prizeText": "₹ 50,000",
    "org": "Moss",
-   "regs": 148,
+   "regs": 156,
    "rank": null
   },
   {
@@ -1693,7 +1798,7 @@
    "prizeUSD": 68651,
    "prizeText": "$68,651",
    "org": "Neighborhood Hacks",
-   "regs": 165,
+   "regs": 179,
    "rank": null
   },
   {
@@ -1719,7 +1824,7 @@
    "prizeUSD": 0,
    "prizeText": "$0",
    "org": "Butt Networks",
-   "regs": 111,
+   "regs": 122,
    "rank": null
   },
   {
@@ -1746,7 +1851,7 @@
    "prizeUSD": 5200,
    "prizeText": "$5,200",
    "org": "HackStorm",
-   "regs": 85,
+   "regs": 86,
    "rank": null
   },
   {
@@ -1929,7 +2034,7 @@
    "prizeUSD": 0,
    "prizeText": "$0",
    "org": "Drexel IEEE",
-   "regs": 63,
+   "regs": 67,
    "rank": null
   },
   {
@@ -1983,7 +2088,7 @@
    "prizeUSD": 500,
    "prizeText": "€500",
    "org": "women in data",
-   "regs": 228,
+   "regs": 238,
    "rank": null
   },
   {
@@ -2010,7 +2115,7 @@
    "prizeUSD": 0,
    "prizeText": "₹ 0",
    "org": "Computer Science and AI Circle @ IISH",
-   "regs": 144,
+   "regs": 152,
    "rank": null
   },
   {
@@ -2192,7 +2297,7 @@
    "prizeUSD": 300,
    "prizeText": "$300",
    "org": "HKN (Eta Kappa Nu)",
-   "regs": 56,
+   "regs": 57,
    "rank": null
   },
   {
@@ -2218,7 +2323,7 @@
    "prizeUSD": 1000,
    "prizeText": "$1,000",
    "org": "NJhackers",
-   "regs": 44,
+   "regs": 49,
    "rank": null
   },
   {
@@ -2244,7 +2349,7 @@
    "prizeUSD": 0,
    "prizeText": "$0",
    "org": "Independent Student Organizer",
-   "regs": 48,
+   "regs": 51,
    "rank": null
   },
   {
@@ -2323,7 +2428,7 @@
    "prizeUSD": 15000,
    "prizeText": "$15,000",
    "org": "DevNetwork",
-   "regs": 1389,
+   "regs": 1458,
    "rank": null
   },
   {
@@ -2349,7 +2454,7 @@
    "prizeUSD": 0,
    "prizeText": "$0",
    "org": "SunnyHacks",
-   "regs": 478,
+   "regs": 493,
    "rank": null
   },
   {
@@ -2427,7 +2532,7 @@
    "prizeUSD": 700,
    "prizeText": "$700",
    "org": "Global NGO Executive Committee",
-   "regs": 260,
+   "regs": 266,
    "rank": null
   },
   {
@@ -2453,7 +2558,7 @@
    "prizeUSD": 1500,
    "prizeText": "$1,500",
    "org": "Launchly",
-   "regs": 100,
+   "regs": 105,
    "rank": null
   },
   {
@@ -2584,7 +2689,7 @@
    "prizeUSD": 0,
    "prizeText": "$0",
    "org": "Carnegie Mellon University Africa",
-   "regs": 37,
+   "regs": 38,
    "rank": null
   },
   {
@@ -2636,7 +2741,7 @@
    "prizeUSD": 10000,
    "prizeText": "$10,000",
    "org": "IWU",
-   "regs": 383,
+   "regs": 393,
    "rank": null
   },
   {
@@ -2744,7 +2849,7 @@
    "prizeUSD": 0,
    "prizeText": "$0",
    "org": "BurHacks",
-   "regs": 181,
+   "regs": 186,
    "rank": null
   },
   {
@@ -2797,7 +2902,7 @@
    "prizeUSD": 10200,
    "prizeText": "$10,200",
    "org": "AI for Human Impact",
-   "regs": 244,
+   "regs": 249,
    "rank": null
   },
   {
@@ -2851,32 +2956,6 @@
    "org": "Financial Cryptography and Data Security",
    "regs": 0,
    "rank": "CCF-C"
-  },
-  {
-   "id": "dp-31612",
-   "name": "NTU Beyond Binary Techathon 2027",
-   "source": "devpost",
-   "url": "https://ntu-beyond-binary-2027.devpost.com/",
-   "type": "hackathon",
-   "online": false,
-   "city": "Singapore",
-   "country": "新加坡",
-   "countryCode": "SG",
-   "region": "亚洲",
-   "lat": 1.3521,
-   "lng": 103.8198,
-   "exact": true,
-   "start": "2027-02-09",
-   "end": "2027-02-13",
-   "days": 5,
-   "cats": [
-    "ai"
-   ],
-   "prizeUSD": 10000,
-   "prizeText": "$10,000",
-   "org": "NTU Women In Tech",
-   "regs": 38,
-   "rank": null
   },
   {
    "id": "ct-developerweek2027-02-09",
@@ -2953,7 +3032,7 @@
    "prizeUSD": 0,
    "prizeText": "$0",
    "org": "MegaHackathonLeague",
-   "regs": 67,
+   "regs": 68,
    "rank": null
   },
   {
@@ -3135,7 +3214,7 @@
    "prizeUSD": 0,
    "prizeText": "$0",
    "org": "HackTCNJ",
-   "regs": 117,
+   "regs": 121,
    "rank": null
   },
   {
@@ -3165,32 +3244,6 @@
    "rank": "CCF-A"
   },
   {
-   "id": "dp-31522",
-   "name": "WiCS Hackathon",
-   "source": "devpost",
-   "url": "https://wics-hackathon.devpost.com/",
-   "type": "hackathon",
-   "online": true,
-   "city": null,
-   "country": null,
-   "countryCode": null,
-   "region": "线上",
-   "lat": null,
-   "lng": null,
-   "exact": false,
-   "start": "2027-02-28",
-   "end": "2027-03-02",
-   "days": 3,
-   "cats": [
-    "social"
-   ],
-   "prizeUSD": 0,
-   "prizeText": "$0",
-   "org": "MLH",
-   "regs": 37,
-   "rank": null
-  },
-  {
    "id": "dp-31535",
    "name": "Build Beyond Hackathon",
    "source": "devpost",
@@ -3213,7 +3266,7 @@
    "prizeUSD": 5000,
    "prizeText": "$5,000",
    "org": "OSC",
-   "regs": 270,
+   "regs": 278,
    "rank": null
   },
   {
@@ -4752,7 +4805,7 @@
    "prizeUSD": 100,
    "prizeText": "$100",
    "org": "UCF",
-   "regs": 51,
+   "regs": 56,
    "rank": null
   },
   {
@@ -6836,7 +6889,7 @@
    "prizeUSD": 12500,
    "prizeText": "$12,500",
    "org": "DevNetwork",
-   "regs": 124,
+   "regs": 127,
    "rank": null
   },
   {
@@ -8669,6 +8722,32 @@
    "rank": "CCF-C"
   },
   {
+   "id": "ccf-wisec27",
+   "name": "WiSec 2027",
+   "source": "ccfddl",
+   "url": "https://ntu-dtc.github.io/wisec2027/",
+   "type": "academic",
+   "online": false,
+   "city": "Singapore",
+   "country": "新加坡",
+   "countryCode": "SG",
+   "region": "亚洲",
+   "lat": 1.3521,
+   "lng": 103.8198,
+   "exact": true,
+   "start": "2027-06-29",
+   "end": "2027-07-02",
+   "days": 4,
+   "cats": [
+    "security"
+   ],
+   "prizeUSD": 0,
+   "prizeText": "",
+   "org": "ACM Conference on Security and Privacy in Wireless and Mobile Networks",
+   "regs": 0,
+   "rank": "CCF-C"
+  },
+  {
    "id": "ccf-icaps27",
    "name": "ICAPS 2027",
    "source": "ccfddl",
@@ -10305,7 +10384,7 @@
    "prizeUSD": 12500,
    "prizeText": "$12,500",
    "org": "DevNetwork",
-   "regs": 63,
+   "regs": 66,
    "rank": null
   },
   {
@@ -11403,6 +11482,32 @@
    "rank": "CCF-B"
   },
   {
+   "id": "ccf-assets27",
+   "name": "ASSETS 2027",
+   "source": "ccfddl",
+   "url": "https://assets27.sigaccess.org/",
+   "type": "academic",
+   "online": false,
+   "city": "Tokyo",
+   "country": "日本",
+   "countryCode": "JP",
+   "region": "亚洲",
+   "lat": 35.6762,
+   "lng": 139.6503,
+   "exact": true,
+   "start": "2027-10-24",
+   "end": "2027-10-27",
+   "days": 4,
+   "cats": [
+    "general"
+   ],
+   "prizeUSD": 0,
+   "prizeText": "",
+   "org": "ACM SIGACCESS Conference on Computers and Accessibility",
+   "regs": 0,
+   "rank": "CCF-C"
+  },
+  {
    "id": "ccf-ase27",
    "name": "ASE 2027",
    "source": "ccfddl",
@@ -11945,7 +12050,7 @@
    "prizeUSD": 18950,
    "prizeText": "$18,950",
    "org": "Hack United",
-   "regs": 55,
+   "regs": 73,
    "rank": null
   },
   {
@@ -11997,7 +12102,7 @@
    "prizeUSD": 100000,
    "prizeText": "₹ 100,000",
    "org": "HARD MODE",
-   "regs": 135,
+   "regs": 136,
    "rank": null
   },
   {
@@ -12181,32 +12286,6 @@
    "org": "International Conference on Medical Image Computing and Computer Assisted",
    "regs": 0,
    "rank": "CCF-B"
-  },
-  {
-   "id": "dp-27097",
-   "name": "evensonarisnord",
-   "source": "devpost",
-   "url": "https://evensonarisnord.devpost.com/",
-   "type": "hackathon",
-   "online": true,
-   "city": null,
-   "country": null,
-   "countryCode": null,
-   "region": "线上",
-   "lat": null,
-   "lng": null,
-   "exact": false,
-   "start": null,
-   "end": null,
-   "days": null,
-   "cats": [
-    "dev"
-   ],
-   "prizeUSD": 150,
-   "prizeText": "$150",
-   "org": "HoustonHacks2026",
-   "regs": 239,
-   "rank": null
   },
   {
    "id": "dp-31681",
